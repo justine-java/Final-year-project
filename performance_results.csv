@@ -1,0 +1,61 @@
+condition,image,read_ms,detect_embed_ms,classify_ms,total_ms,predicted_name,confidence
+"Good Lighting, Frontal",onyango_007.jpg,116.2,2863.37,52.32,3031.89,onyango,0.9935
+"Good Lighting, Frontal",onyango_008.jpg,1.46,2439.05,1.87,2442.38,onyango,0.9964
+"Good Lighting, Frontal",onyango_009.jpg,1.88,2382.73,1.48,2386.09,onyango,0.9958
+"Good Lighting, Frontal",onyango_010.jpg,1.68,2808.26,1.48,2811.42,onyango,0.9964
+"Good Lighting, Frontal",onyango_011.jpg,2.17,2350.44,1.44,2354.05,onyango,0.9952
+"Good Lighting, Frontal",onyango_012.jpg,1.52,2451.17,1.48,2454.17,onyango,0.9951
+"Good Lighting, Frontal",onyango_013.jpg,1.59,2362.64,1.47,2365.69,onyango,0.9944
+"Good Lighting, Frontal",onyango_014.jpg,1.47,2430.72,1.49,2433.68,onyango,0.9948
+"Good Lighting, Frontal",onyango_015.jpg,1.47,2550.69,1.49,2553.65,onyango,0.9962
+"Good Lighting, Frontal",onyango_016.jpg,1.5,2650.3,1.54,2653.34,onyango,0.9952
+"Good Lighting, Frontal",onyango_017.jpg,1.7,2772.09,1.55,2775.34,onyango,0.995
+"Good Lighting, Frontal",onyango_018.jpg,1.37,2496.15,1.52,2499.04,onyango,0.9862
+"Good Lighting, Frontal",onyango_019.jpg,1.47,2396.26,1.55,2399.29,onyango,0.9954
+"Good Lighting, Frontal",onyango_020.jpg,1.39,2408.44,1.5,2411.33,onyango,0.9941
+"Good Lighting, Frontal",onyango_021.jpg,1.5,2508.35,3.24,2513.09,onyango,0.996
+"Good Lighting, Frontal",onyango_022.jpg,1.52,2985.15,1.5,2988.18,onyango,0.9921
+"Good Lighting, Frontal",onyango_023.jpg,1.55,2527.94,1.45,2530.94,onyango,0.9941
+"Good Lighting, Frontal",onyango_024.jpg,1.79,3004.17,2.05,3008.01,onyango,0.9948
+"Good Lighting, Frontal",onyango_025.jpg,1.29,2405.49,1.46,2408.25,onyango,0.9948
+"Good Lighting, Frontal",onyango_026.jpg,1.35,2381.54,1.48,2384.38,onyango,0.997
+"Moderate Lighting, Partial Occlusion",onyango_077 - Copy.jpg,1.68,2329.35,1.47,2332.49,onyango,0.9929
+"Moderate Lighting, Partial Occlusion",onyango_077.jpg,1.34,2439.75,1.77,2442.86,onyango,0.9929
+"Moderate Lighting, Partial Occlusion",onyango_078 - Copy.jpg,1.55,2531.62,1.57,2534.74,onyango,0.9968
+"Moderate Lighting, Partial Occlusion",onyango_078.jpg,1.62,2436.26,1.51,2439.39,onyango,0.9968
+"Moderate Lighting, Partial Occlusion",onyango_079 - Copy.jpg,1.66,2360.45,1.53,2363.64,onyango,0.9955
+"Moderate Lighting, Partial Occlusion",onyango_079.jpg,1.52,2376.9,1.47,2379.89,onyango,0.9955
+"Moderate Lighting, Partial Occlusion",onyango_080 - Copy.jpg,1.43,2413.3,1.65,2416.38,onyango,0.997
+"Moderate Lighting, Partial Occlusion",onyango_081 - Copy.jpg,1.78,2509.09,1.6,2512.47,onyango,0.9936
+"Moderate Lighting, Partial Occlusion",onyango_082 - Copy.jpg,1.51,2434.74,1.82,2438.07,onyango,0.9951
+"Moderate Lighting, Partial Occlusion",onyango_083 - Copy.jpg,1.67,2439.79,1.59,2443.05,onyango,0.995
+"Moderate Lighting, Partial Occlusion",onyango_083.jpg,1.8,2470,1.68,2473.48,onyango,0.995
+"Moderate Lighting, Partial Occlusion",onyango_084 - Copy.jpg,1.85,2589.73,4.57,2596.15,onyango,0.9947
+"Moderate Lighting, Partial Occlusion",onyango_084.jpg,3.52,2780.82,1.74,2786.08,onyango,0.9947
+"Moderate Lighting, Partial Occlusion",onyango_085 - Copy.jpg,1.16,2373.59,1.61,2376.36,onyango,0.9835
+"Moderate Lighting, Partial Occlusion",onyango_085.jpg,1.19,2337.25,1.63,2340.08,onyango,0.9835
+"Moderate Lighting, Partial Occlusion",onyango_086 - Copy.jpg,1.34,2373.85,1.53,2376.72,onyango,0.9913
+"Moderate Lighting, Partial Occlusion",onyango_086.jpg,1.38,2543.46,2.1,2546.95,onyango,0.9913
+"Moderate Lighting, Partial Occlusion",onyango_087 - Copy.jpg,1.38,2436.5,1.78,2439.66,onyango,0.9927
+"Moderate Lighting, Partial Occlusion",onyango_088 - Copy.jpg,1.75,2501.52,1.5,2504.77,onyango,0.9943
+"Moderate Lighting, Partial Occlusion",onyango_089 - Copy.jpg,2.84,2460.73,1.86,2465.44,onyango,0.994
+Low Lighting,onyango_180.jpg,1.62,2499.21,1.96,2502.79,onyango,0.9962
+Low Lighting,onyango_181.jpg,1.56,2459.75,1.85,2463.16,onyango,0.9942
+Low Lighting,onyango_182.jpg,1.74,2458.18,1.84,2461.76,onyango,0.9967
+Low Lighting,onyango_183.jpg,1.89,2494.93,1.53,2498.36,onyango,0.9952
+Low Lighting,onyango_184.jpg,1.4,2432.42,1.78,2435.6,onyango,0.9965
+Low Lighting,onyango_185.jpg,1.26,2371.96,1.6,2374.82,onyango,0.9974
+Low Lighting,onyango_186.jpg,1.27,2369.21,1.5,2371.98,onyango,0.9962
+Low Lighting,onyango_187.jpg,1.32,2420.59,1.56,2423.47,onyango,0.9955
+Low Lighting,onyango_188.jpg,1.34,2402.99,1.64,2405.96,onyango,0.9964
+Low Lighting,onyango_189.jpg,1.12,2352.29,1.48,2354.89,onyango,0.991
+Low Lighting,onyango_190.jpg,1.03,2348.13,1.55,2350.7,onyango,0.9954
+Low Lighting,onyango_191.jpg,1.39,2349.77,1.77,2352.94,onyango,0.9947
+Low Lighting,onyango_192.jpg,1.35,2543.31,1.6,2546.26,onyango,0.996
+Low Lighting,onyango_193.jpg,1.02,2333.16,1.47,2335.66,onyango,0.9933
+Low Lighting,onyango_194.jpg,1.04,2321.53,1.49,2324.06,onyango,0.9964
+Low Lighting,onyango_195.jpg,1.45,2329.36,1.5,2332.32,onyango,0.9928
+Low Lighting,onyango_196.jpg,1.2,2380.53,1.5,2383.22,onyango,0.9939
+Low Lighting,onyango_197.jpg,1.09,2330.06,1.47,2332.62,onyango,0.9876
+Low Lighting,onyango_198.jpg,1.06,2245.99,1.53,2248.58,onyango,0.9918
+Low Lighting,onyango_199.jpg,1.09,2310.25,1.45,2312.78,onyango,0.996
