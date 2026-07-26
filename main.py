@@ -118,6 +118,26 @@ def create_dummy_images():
 create_dummy_images()
 
 
+def apply_clahe(frame):
+    """
+    Applies CLAHE (Contrast Limited Adaptive Histogram Equalisation) in
+    LAB colour space to normalise lighting across video frames.
+
+    Enhances only the L (Lightness) channel, preserving colour information.
+    clipLimit=2.0  -- prevents noise amplification in uniform/flat regions.
+    tileGridSize=(8,8) -- applies local contrast enhancement across 8x8 tiles.
+
+    Called before face detection and embedding extraction so that both
+    Haar Cascade and VGG-Face receive a consistently lit input image,
+    improving recognition accuracy under poor or uneven lighting conditions.
+    """
+    lab = cv2.cvtColor(frame, cv2.COLOR_BGR2LAB)
+    l, a, b = cv2.split(lab)
+    clahe = cv2.createCLAHE(clipLimit=2.0, tileGridSize=(8, 8))
+    l_enhanced = clahe.apply(l)
+    lab_merged = cv2.merge((l_enhanced, a, b))
+    return cv2.cvtColor(lab_merged, cv2.COLOR_LAB2BGR)
+
 # ---------------------------------------------------------------------------
 # LoginWindow
 # ---------------------------------------------------------------------------
@@ -620,16 +640,6 @@ class FaceRecognitionApp:
         self.recognize_button.grid(column=1, row=0, padx=5, pady=5, sticky="ew")
         self._apply_hover_effect(self.recognize_button, ACCENT_COLOR, ACCENT_HOVER_COLOR)
 
-        # self.stop_button = tk.Button(
-        #     button_frame, text="Stop All",
-        #     font=(FONT_FAMILY, BUTTON_FONT_SIZE, "bold"),
-        #     bg=DANGER_COLOR, fg=TEXT_COLOR,
-        #     command=self.stop_all_processes,
-        #     activebackground=DANGER_HOVER_COLOR, bd=0, relief=tk.RAISED,
-        #     state=tk.DISABLED)
-        # self.stop_button.grid(column=2, row=0, padx=5, pady=5, sticky="ew")
-        # self._apply_hover_effect(self.stop_button, DANGER_COLOR, DANGER_HOVER_COLOR)
-
         self.upload_button = tk.Button(
             button_frame, text="Upload Image",
             font=(FONT_FAMILY, BUTTON_FONT_SIZE, "bold"),
@@ -829,6 +839,9 @@ class FaceRecognitionApp:
                 print("Failed to grab frame during dataset capture.")
                 break
 
+            # Apply CLAHE so captured training images are lighting-normalised
+            frame = apply_clahe(frame)
+
             gray  = cv2.cvtColor(frame, cv2.COLOR_BGR2GRAY)
             faces = face_cascade.detectMultiScale(gray, 1.3, 5)
 
@@ -1018,6 +1031,9 @@ class FaceRecognitionApp:
             ret, frame = self.cap.read()
             if not ret:
                 break
+
+            # Apply CLAHE so captured training images are lighting-normalised
+            frame = apply_clahe(frame)
 
             gray  = cv2.cvtColor(frame, cv2.COLOR_BGR2GRAY)
             faces = face_cascade.detectMultiScale(gray, 1.3, 5)
@@ -1365,6 +1381,9 @@ class FaceRecognitionApp:
                 except queue.Full:
                     pass
                 continue
+
+            # Apply CLAHE so captured training images are lighting-normalised
+            frame = apply_clahe(frame)
 
             gray  = cv2.cvtColor(frame, cv2.COLOR_BGR2GRAY)
             faces = face_cascade.detectMultiScale(gray, 1.3, 5)
